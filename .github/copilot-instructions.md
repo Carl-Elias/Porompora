@@ -1,0 +1,8 @@
+- [x] Workspace created for Porompora Family Tree web application.
+- [x] Basic project structure with frontend, backend, and docs folders created.
+- [x] Frontend React application set up with Vite, including:
+  - Material UI theme configured
+  - Basic routing structure implemented
+  - Common components created (Layout, Navbar, Footer)
+  - Key pages created (Home, Login, Register, Profile, FamilyTree, Relationships, NotFound)
+- [ ] Next: Set up the backend Node.js/Express application with MongoDB.
